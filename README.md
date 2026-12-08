@@ -2,6 +2,6 @@
 ---
 
 Go · Rust · C  
-Linux · NetSec · RE
+Linux · NetSec · AI
 
 ---
